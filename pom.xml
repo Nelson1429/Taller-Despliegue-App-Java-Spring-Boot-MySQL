@@ -24,10 +24,10 @@
 
     <dependencies>
 
-        <!-- MySQL Driver (Revertido por petición del usuario) -->
+        <!-- PostgreSQL (Render y local con Docker) -->
         <dependency>
-            <groupId>com.mysql</groupId>
-            <artifactId>mysql-connector-j</artifactId>
+            <groupId>org.postgresql</groupId>
+            <artifactId>postgresql</artifactId>
             <scope>runtime</scope>
         </dependency>
 
@@ -35,12 +35,6 @@
         <dependency>
             <groupId>org.springframework.boot</groupId>
             <artifactId>spring-boot-starter-data-jpa</artifactId>
-        </dependency>
-        <!-- Dialectos Hibernate para MySQL &lt; 8 (p. ej. XAMPP antiguo); evita HHH000511 con MySQLDialect estándar -->
-        <dependency>
-            <groupId>org.hibernate.orm</groupId>
-            <artifactId>hibernate-community-dialects</artifactId>
-            <version>6.6.26.Final</version>
         </dependency>
 
         <!-- Web -->
